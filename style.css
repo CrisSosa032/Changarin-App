@@ -1,0 +1,82 @@
+/* ====================================================================
+   Archivo: style.css
+   Colores Principales: #56A827 (Verde) y #2C3E50 (Gris Oscuro)
+   ==================================================================== */
+
+/* 1. Definición de Variables CSS (opcional pero recomendado para consistencia) */
+:root {
+    --color-primary: #56A827;
+    --color-secondary: #2C3E50;
+    --color-text: #333;
+    --color-light: #F8F9FA;
+}
+
+body {
+    background-color: var(--color-light);
+    color: var(--color-text);
+}
+
+/* 2. HEADER (Navbar) */
+.navbar {
+    background-color: var(--color-primary) !important;
+    border-bottom: 2px solid var(--color-secondary);
+}
+.navbar-brand {
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #fff !important;
+}
+
+/* 3. SIDEBAR (Menú de Categorías) */
+#sidebarMenu {
+    background-color: var(--color-light);
+}
+#sidebarMenu .list-group-item.active {
+    background-color: var(--color-primary);
+    border-color: var(--color-primary);
+    color: #fff;
+    font-weight: bold;
+}
+#sidebarMenu .list-group-item:hover:not(.active) {
+    background-color: #e9ecef; /* Ligeramente más oscuro al pasar el mouse */
+}
+
+/* 4. TARJETAS DE PRODUCTO */
+.card {
+    border: 1px solid #ddd;
+    transition: transform 0.2s;
+}
+.card:hover {
+    transform: translateY(-5px); /* Efecto de elevación al pasar el mouse */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+.card-title {
+    color: var(--color-secondary); /* Títulos en gris oscuro */
+}
+
+/* 5. BOTONES DE ACCIÓN (Añadir al Carrito) */
+.btn-primary {
+    background-color: var(--color-primary);
+    border-color: var(--color-primary);
+}
+.btn-primary:hover {
+    background-color: #43841e; /* Un tono un poco más oscuro al pasar el mouse */
+    border-color: #43841e;
+}
+
+/* 6. MODALES */
+/* Estilo para los encabezados de los modales para usar la paleta */
+#carritoModal .modal-header {
+    background-color: var(--color-primary) !important;
+}
+#clienteModal .modal-header {
+    background-color: var(--color-secondary) !important;
+}
+.btn-close-white {
+    filter: invert(1); /* Hace que el botón de cerrar sea blanco */
+}
+
+/* 7. FOOTER */
+footer {
+    background-color: var(--color-secondary) !important;
+}

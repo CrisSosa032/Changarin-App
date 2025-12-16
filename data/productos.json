@@ -1,0 +1,122 @@
+  [
+  {
+    "id": 1,
+    "nombre": "Papa",
+    "precio": 400,
+    "categoria": "Verduras"
+  },
+  {
+    "id": 2,
+    "nombre": "Cebolla",
+    "precio": 800,
+    "categoria": "Verduras"
+  },
+  {
+    "id": 3,
+    "nombre": "Zanahoria",
+    "precio": 1200,
+    "categoria": "Verduras"
+  },
+  {
+    "id": 4,
+    "nombre": "Tomate",
+    "precio": 1200,
+    "categoria": "Verduras"
+  },
+  {
+    "id": 5,
+    "nombre": "Pimiento",
+    "precio": 400,
+    "categoria": "Verduras"
+  },
+  {
+    "id": 6,
+    "nombre": "Bananas",
+    "precio": 3000,
+    "categoria": "Frutas"
+  },
+  {
+    "id": 7,
+    "nombre": "Manzana",
+    "precio": 800,
+    "categoria": "Frutas"
+  },
+  {
+    "id": 8,
+    "nombre": "Pera",
+    "precio": 800,
+    "categoria": "Frutas"
+  },
+  {
+    "id": 9,
+    "nombre": "Durazno",
+    "precio": 3500,
+    "categoria": "Frutas"
+  },
+  {
+    "id": 10,
+    "nombre": "Ciruela",
+    "precio": 3500,
+    "categoria": "Frutas"
+  },
+  {
+    "id": 11,
+    "nombre": "Acelga",
+    "precio": 2500,
+    "categoria": "Hortalizas"
+  },
+  {
+    "id": 12,
+    "nombre": "Espinaca",
+    "precio": 2500,
+    "categoria": "Hortalizas"
+  },
+  {
+    "id": 13,
+    "nombre": "Rucula",
+    "precio": 800,
+    "categoria": "Hortalizas"
+  },
+  {
+    "id": 14,
+    "nombre": "Menta",
+    "precio": 1500,
+    "categoria": "Hortalizas"
+  },
+  {
+    "id": 15,
+    "nombre": "Lechuga",
+    "precio": 2400,
+    "categoria": "Hortalizas"
+  },
+  {
+    "id": 16,
+    "nombre": "Pollo (Entero)",
+    "precio": 4000,
+    "categoria": "Pollo"
+  },
+  {
+    "id": 17,
+    "nombre": "Patamuslo",
+    "precio": 4000,
+    "categoria": "Pollo"
+  },
+  {
+    "id": 18,
+    "nombre": "Alita",
+    "precio": 2500,
+    "categoria": "Pollo"
+  },
+  {
+    "id": 19,
+    "nombre": "Suprema",
+    "precio": 7500,
+    "categoria": "Pollo"
+  },
+  {
+    "id": 20,
+    "nombre": "Pechuga",
+    "precio": 7000,
+    "categoria": "Pollo"
+  }
+]
